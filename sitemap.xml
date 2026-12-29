@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The root page, and the front pages of projects that have no sitemap of their own. A project that gets one moves to robots.txt. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hayktarkhanyan.github.io/</loc></url>
+  <url><loc>https://hayktarkhanyan.github.io/python_math_ml_course/</loc></url>
+  <url><loc>https://hayktarkhanyan.github.io/sample_problems_qysu/</loc></url>
+  <url><loc>https://hayktarkhanyan.github.io/differential_equations/</loc></url>
+  <url><loc>https://hayktarkhanyan.github.io/armenian-shvi/</loc></url>
+  <url><loc>https://hayktarkhanyan.github.io/latex_tutorial/</loc></url>
+  <url><loc>https://hayktarkhanyan.github.io/armenia-driving-test/</loc></url>
+  <url><loc>https://hayktarkhanyan.github.io/germany-naturalization-test/</loc></url>
+</urlset>
