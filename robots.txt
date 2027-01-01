@@ -6,3 +6,4 @@ Allow: /
 Sitemap: https://hayktarkhanyan.github.io/sitemap.xml
 Sitemap: https://hayktarkhanyan.github.io/lav-baner/sitemap-index.xml
 Sitemap: https://hayktarkhanyan.github.io/ughegh_amprop/sitemap.xml
+Sitemap: https://hayktarkhanyan.github.io/python_math_ml_course/sitemap.xml
